@@ -1,0 +1,55 @@
+{
+  "google": {
+    "name": "Que Sopa!! Servicio de Asado Móvil y Catering -Cocina Panameña Hecha en Casa!",
+    "category": "Mobile caterer",
+    "address": "San Miguelito, Provincia de Panamá",
+    "phone": "6616-1792",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 7 a.m. a 10 p.m., Copiar el horario de atención"
+    },
+    "rating": "5.0",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Fernando Luciani\nLocal Guide · 112 opiniones",
+        "stars": "5",
+        "text": "Buenísima comida, buen ambiente"
+      },
+      {
+        "name": "Fernando Luciani\nLocal Guide · 112 opiniones",
+        "stars": "5",
+        "text": "Buenísima comida, buen ambiente"
+      },
+      {
+        "name": "Eduardo Estrada\n1 opinión",
+        "stars": "5",
+        "text": "Excelente el Sabor de Toda la    Variedad  que ofrecen"
+      },
+      {
+        "name": "Eduardo Estrada\n1 opinión",
+        "stars": "5",
+        "text": "Excelente el Sabor de Toda la    Variedad  que ofrecen"
+      },
+      {
+        "name": "Jorge Díaz\n5 opiniones",
+        "stars": "5",
+        "text": "Buena comida"
+      },
+      {
+        "name": "Jorge Díaz\n5 opiniones",
+        "stars": "5",
+        "text": "Buena comida"
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T12:10:22.208518"
+}
